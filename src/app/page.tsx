@@ -3,7 +3,7 @@ const Home = () => {
     <div className="text-center">
       {/* Hero Section */}
       <img
-        src="/banner.jpg"
+        src="/banner1.jpg"
         alt="business"
         className="w-full h-64 object-cover rounded-lg shadow-md"
       />
